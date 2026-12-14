@@ -1,0 +1,135 @@
+/* Configuración general */
+* {
+    /* Incluye bordes y espacios dentro del tamaño */
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5e6d3;
+    color: #442c20;
+}
+
+/* Encabezado */
+header {
+    background-color: #442c20;
+    color: white;
+    padding: 15px;
+
+    /* Organiza el contenido horizontalmente */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Enlaces del menú */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+
+    /* Suaviza el cambio de color */
+    transition: 0.3s;
+}
+
+/* Cambia el color al pasar el cursor */
+nav a:hover {
+    color: orange;
+}
+
+/* Secciones principales */
+section {
+    text-align: center;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+/* Imagen principal */
+#inicio img {
+    width: 80%;
+    max-width: 500px;
+    height: 250px;
+
+    /* Ajusta la imagen sin deformarla */
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+/* Productos */
+.productos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    /* Espacio entre tarjetas */
+    gap: 20px;
+}
+
+/* Tarjetas */
+.tarjeta {
+    background-color: white;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+
+    /* Agrega una sombra */
+    box-shadow: 0 3px 8px gray;
+
+    /* Suaviza los efectos */
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el cursor */
+.tarjeta:hover {
+    transform: scale(1.05);
+}
+
+/* Imágenes de productos */
+.tarjeta img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Contacto */
+#contacto {
+    background-color: #e4c9a8;
+    border-radius: 10px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #442c20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .tarjeta {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    #inicio img {
+        width: 100%;
+    }
+}
